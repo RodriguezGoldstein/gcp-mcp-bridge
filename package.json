@@ -1,0 +1,22 @@
+{
+  "name": "google-dev-knowledge-mcp-bridge",
+  "version": "1.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Local stdio MCP bridge for the Google Developer Knowledge MCP endpoint.",
+  "bin": {
+    "google-dev-knowledge-mcp-bridge": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check src/*.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "google-auth-library": "^10.6.1",
+    "lru-cache": "^10.4.3"
+  }
+}
